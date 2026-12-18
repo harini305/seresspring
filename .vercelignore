@@ -1,0 +1,7 @@
+docs
+qa
+shots
+design-backups
+*.log
+.env*
+.vercel
